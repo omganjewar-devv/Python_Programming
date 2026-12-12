@@ -1,0 +1,2 @@
+print("Ganpati Bappa Morya...")
+
